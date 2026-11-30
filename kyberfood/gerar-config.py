@@ -25,7 +25,7 @@ from pathlib import Path
 
 REPO = "BrunoPaulinoF/rdgen"
 RUSTDESK_VERSION = "1.5.3"
-RELEASE_NUMBER = "2"  # suba quando gerar de novo com a MESMA versao do RustDesk
+RELEASE_NUMBER = "3"  # suba quando gerar de novo com a MESMA versao do RustDesk
 
 SERVER = "148.230.73.219"
 SERVER_PORT = "21116"
@@ -76,7 +76,9 @@ def main() -> None:
     custom = {
         "conn-type": "incoming",  # o cliente so RECEBE acesso, nao controla ninguem
         "disable-settings": "Y",  # o cliente nao consegue trocar o servidor sem querer
-        "app-name": APP_NAME_DISPLAY,
+        # SEM espaco: o instalador do RustDesk 1.5.x recusa nome com espaco ("Installation failed:
+        # Application name must start with a letter..."). Com espaco so roda sem instalar.
+        "app-name": APP_NAME,
         "override-settings": override,
         "default-settings": {},
     }
