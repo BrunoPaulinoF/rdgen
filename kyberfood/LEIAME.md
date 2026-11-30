@@ -17,3 +17,4 @@ O site `kyberfood.com.br/suporte` baixa o `SuporteKyberFood.exe` das *Releases* 
 5. No site, troque a versão em `src/lib/remote-support.ts` do repositório `kyberfood`.
 
 Ícone e logo: `kyberfood/marca/` (fontes em SVG) e `kyberfood/icon/get_png`, `kyberfood/logo/get_png` (os PNG usados).
+A logo aparece no programa em no máximo 300 x 60: mantenha o desenho largo e baixo, com o texto grande.
