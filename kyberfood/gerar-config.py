@@ -25,7 +25,7 @@ from pathlib import Path
 
 REPO = "BrunoPaulinoF/rdgen"
 RUSTDESK_VERSION = "1.5.3"
-RELEASE_NUMBER = "3"  # suba quando gerar de novo com a MESMA versao do RustDesk
+RELEASE_NUMBER = "4"  # suba quando gerar de novo com a MESMA versao do RustDesk
 
 SERVER = "148.230.73.219"
 SERVER_PORT = "21116"
